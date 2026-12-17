@@ -5,7 +5,10 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="TqTgjEN9n3Y5nzrm3JTw-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Actor" vertex="1">
-          <mxGeometry height="60" width="30" x="400" y="430" as="geometry" />
+          <mxGeometry height="60" width="30" x="510" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="TqTgjEN9n3Y5nzrm3JTw-2" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;strokeColor=#B9A6F0;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F3EEFF;" value="" vertex="1">
+          <mxGeometry height="80" width="60" x="130" y="400" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
